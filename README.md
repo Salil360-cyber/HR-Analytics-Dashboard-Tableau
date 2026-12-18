@@ -5,6 +5,9 @@ Interactive HR Analytics dashboard built using Tableau to analyse employee attri
 An interactive **HR Analytics Dashboard** built using **Tableau** to transform employee workforce data into meaningful business insights. The dashboard enables HR professionals to monitor employee demographics, attrition trends, workforce distribution, and job satisfaction through interactive visualizations, supporting data-driven HR decision-making.
 
 ## Project Overview 
+
+> **Course project:** built by following a guided tutorial on a public HR dataset (1,470 employees). The numbers below were rechecked against the Excel file with Python.
+
 Organizations generate large volumes of employee data every day, but extracting actionable insights from spreadsheets and static reports can be challenging. This project demonstrates how Tableau can be used to convert raw HR data into an interactive dashboard that helps HR teams understand workforce trends, identify high-risk employee groups, and support employee retention strategies.
 
 ## Project Objectives
@@ -66,10 +69,10 @@ The project uses an HR Employee Dataset containing employee-related information 
 
 ## Key Business Insights
 
-- Sales department recorded the highest employee attrition.
-- Employees aged **25–34** experienced the highest attrition.
-- Male employees showed higher attrition than female employees.
-- Employees from **Life Sciences** and **Medical** education backgrounds contributed the highest attrition.
+- **Department:** Research & Development has the most leavers (133 of 237), but Sales has the highest attrition rate (20.6%, 92 of 446 employees) versus 13.8% in R&D.
+- **Age:** employees aged **25–34** have the most leavers (112, a 20.2% rate). The highest rate is among those under 25 (39.2%, 38 of 97).
+- **Gender:** male employees have more leavers (150 vs 87) and a slightly higher rate (17.0% vs 14.8%).
+- **Education field:** **Life Sciences** (89) and **Medical** (63) backgrounds have the most leavers, because they are the biggest groups; their rates (14.7% and 13.6%) are below the 16.12% average, while Technical Degree (24.2%) and Marketing (22.0%) are above it.
 - Overall attrition rate was **16.12%**, highlighting opportunities to strengthen employee retention strategies.
 
 ## Dashboard Features
@@ -87,9 +90,8 @@ The project uses an HR Employee Dataset containing employee-related information 
 ## How to View the Dashboard
 
 1. Download the repository.
-2. Open the `.twbx` file using Tableau Desktop or Tableau Public.
-3. Explore the dashboard using the available interactive filters.
-4. Analyse workforce trends and employee attrition.
+2. Look at the dashboard screenshot above (`HR ANALYTICS REPORTS DASHBOARD.png`). The Tableau workbook file is not uploaded here.
+3. To rebuild it, connect Tableau to `HR Data Set.xlsx` (sheet `HR data`) and build the charts listed under KPIs.
 
 ## Business Value
 
